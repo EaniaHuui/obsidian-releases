@@ -30154,5 +30154,12 @@
     "author": "A.W. Alberts",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Export notes to professional PDFs via Typst: cover page, TOC, templates, callouts, 5 languages.",
     "repo": "tisgoud/Obsidian-Omd2Typst"
+  },
+  {
+    "id": "daily-note-recall",
+    "name": "Obsidian 每日回顾",
+    "author": "Eania",
+    "description": "每天回顾你的历史笔记。",
+    "repo": "EaniaHuui/obsidian-daily-recall-plugin"
   }
 ]
